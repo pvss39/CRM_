@@ -1,0 +1,33 @@
+Starting refund agent on http://localhost:8000 (backend=ollama, model=qwen2.5:7b)
+INFO:     127.0.0.1:54180 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54182 - "POST /api/chat HTTP/1.1" 200 OK
+[test_loc][user_input] User: Hi, I want a refund for order ORD001. My customer ID is C001.
+[test_loc][agent_step] Iteration 1
+[test_loc][tool_call] get_customer('C001')
+[test_loc][tool_result] Found: Alice Johnson (refunds_30d=0, fraud_flags=0)
+[test_loc][tool_call] get_order('ORD001')
+[test_loc][tool_result] Found: Wireless Headphones $150.0 days_old=15 opened=False final_sale=False
+[test_loc][agent_step] Iteration 2
+[test_loc][tool_call] evaluate_policy(customer=C001, order=ORD001)
+[test_loc][policy_engine] DECISION=APPROVE | rules=RULE-002,RULE-007 | refund_type=full
+[test_loc][agent_step] Iteration 3
+[test_loc][agent_thinking] Your request has been approved based on the company's refund policy. Since the item was unopened and within the acceptable return period, you are eligible for a full refund.
+
+The refund will be issued
+[test_loc][final_response] Your request has been approved based on the company's refund policy. Since the item was unopened and within the acceptable return period, you are eligible for a full refund.
+
+The refund will be issued
+INFO:     127.0.0.1:50918 - "POST /api/chat HTTP/1.1" 200 OK
+[test_den][user_input] User: I want a refund for order ORD006 customer C005. It was delivered 35 days ago.
+[test_den][agent_step] Iteration 1
+[test_den][tool_call] get_customer('C005')
+[test_den][tool_result] Found: Eve Wilson (refunds_30d=2, fraud_flags=1)
+[test_den][tool_call] get_order('ORD006')
+[test_den][tool_result] Found: Phone Case $49.99 days_old=35 opened=False final_sale=False
+[test_den][agent_step] Iteration 2
+[test_den][tool_call] evaluate_policy(customer=C005, order=ORD006)
+[test_den][policy_engine] DECISION=DENY | rules=RULE-001 | refund_type=none
+[test_den][agent_step] Iteration 3
+[test_den][agent_thinking] I understand you'd like a refund for your order, but according to our policies outlined in "RULE-001," items must be returned within 30 days of delivery. Since your order was delivered 35 days ago, un
+[test_den][final_response] I understand you'd like a refund for your order, but according to our policies outlined in "RULE-001," items must be returned within 30 days of delivery. Since your order was delivered 35 days ago, un
+INFO:     127.0.0.1:50937 - "POST /api/chat HTTP/1.1" 200 OK

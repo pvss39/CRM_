@@ -1,0 +1,277 @@
+{
+  "customers": {
+    "C001": {
+      "id": "C001",
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "account_age_days": 365,
+      "refunds_last_30_days": 0,
+      "fraud_flags": 0
+    },
+    "C002": {
+      "id": "C002",
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "account_age_days": 180,
+      "refunds_last_30_days": 0,
+      "fraud_flags": 0
+    },
+    "C003": {
+      "id": "C003",
+      "name": "Charlie Brown",
+      "email": "charlie@example.com",
+      "account_age_days": 45,
+      "refunds_last_30_days": 4,
+      "fraud_flags": 2
+    },
+    "C004": {
+      "id": "C004",
+      "name": "Diana Prince",
+      "email": "diana@example.com",
+      "account_age_days": 730,
+      "refunds_last_30_days": 0,
+      "fraud_flags": 0
+    },
+    "C005": {
+      "id": "C005",
+      "name": "Eve Wilson",
+      "email": "eve@example.com",
+      "account_age_days": 90,
+      "refunds_last_30_days": 2,
+      "fraud_flags": 1
+    },
+    "C006": {
+      "id": "C006",
+      "name": "Frank Miller",
+      "email": "frank@example.com",
+      "account_age_days": 120,
+      "refunds_last_30_days": 0,
+      "fraud_flags": 0
+    },
+    "C007": {
+      "id": "C007",
+      "name": "Grace Lee",
+      "email": "grace@example.com",
+      "account_age_days": 200,
+      "refunds_last_30_days": 5,
+      "fraud_flags": 3
+    },
+    "C008": {
+      "id": "C008",
+      "name": "Henry Zhang",
+      "email": "henry@example.com",
+      "account_age_days": 60,
+      "refunds_last_30_days": 1,
+      "fraud_flags": 0
+    },
+    "C009": {
+      "id": "C009",
+      "name": "Iris Davis",
+      "email": "iris@example.com",
+      "account_age_days": 400,
+      "refunds_last_30_days": 0,
+      "fraud_flags": 0
+    },
+    "C010": {
+      "id": "C010",
+      "name": "Jack Taylor",
+      "email": "jack@example.com",
+      "account_age_days": 150,
+      "refunds_last_30_days": 2,
+      "fraud_flags": 0
+    },
+    "C011": {
+      "id": "C011",
+      "name": "Karen Martinez",
+      "email": "karen@example.com",
+      "account_age_days": 270,
+      "refunds_last_30_days": 0,
+      "fraud_flags": 0
+    },
+    "C012": {
+      "id": "C012",
+      "name": "Leo Anderson",
+      "email": "leo@example.com",
+      "account_age_days": 100,
+      "refunds_last_30_days": 0,
+      "fraud_flags": 0
+    },
+    "C013": {
+      "id": "C013",
+      "name": "Mia Chen",
+      "email": "mia@example.com",
+      "account_age_days": 500,
+      "refunds_last_30_days": 0,
+      "fraud_flags": 0
+    },
+    "C014": {
+      "id": "C014",
+      "name": "Nathan Scott",
+      "email": "nathan@example.com",
+      "account_age_days": 30,
+      "refunds_last_30_days": 0,
+      "fraud_flags": 0
+    },
+    "C015": {
+      "id": "C015",
+      "name": "Olivia White",
+      "email": "olivia@example.com",
+      "account_age_days": 350,
+      "refunds_last_30_days": 0,
+      "fraud_flags": 0
+    }
+  },
+  "orders": {
+    "ORD001": {
+      "id": "ORD001",
+      "customer_id": "C001",
+      "amount": 150.00,
+      "item": "Wireless Headphones",
+      "status": "delivered",
+      "days_since_delivery": 15,
+      "opened": false,
+      "final_sale": false
+    },
+    "ORD002": {
+      "id": "ORD002",
+      "customer_id": "C001",
+      "amount": 89.99,
+      "item": "USB Cable (Final Sale)",
+      "status": "delivered",
+      "days_since_delivery": 10,
+      "opened": false,
+      "final_sale": true
+    },
+    "ORD003": {
+      "id": "ORD003",
+      "customer_id": "C002",
+      "amount": 299.99,
+      "item": "Laptop Stand",
+      "status": "delivered",
+      "days_since_delivery": 5,
+      "opened": true,
+      "final_sale": false
+    },
+    "ORD004": {
+      "id": "ORD004",
+      "customer_id": "C003",
+      "amount": 199.99,
+      "item": "Mechanical Keyboard",
+      "status": "delivered",
+      "days_since_delivery": 20,
+      "opened": true,
+      "final_sale": false
+    },
+    "ORD005": {
+      "id": "ORD005",
+      "customer_id": "C004",
+      "amount": 1200.00,
+      "item": "Monitor 4K",
+      "status": "delivered",
+      "days_since_delivery": 8,
+      "opened": false,
+      "final_sale": false
+    },
+    "ORD006": {
+      "id": "ORD006",
+      "customer_id": "C005",
+      "amount": 49.99,
+      "item": "Phone Case",
+      "status": "delivered",
+      "days_since_delivery": 35,
+      "opened": false,
+      "final_sale": false
+    },
+    "ORD007": {
+      "id": "ORD007",
+      "customer_id": "C006",
+      "amount": 599.99,
+      "item": "Tablet",
+      "status": "delivered",
+      "days_since_delivery": 12,
+      "opened": false,
+      "final_sale": false
+    },
+    "ORD008": {
+      "id": "ORD008",
+      "customer_id": "C007",
+      "amount": 79.99,
+      "item": "Smart Watch",
+      "status": "delivered",
+      "days_since_delivery": 3,
+      "opened": false,
+      "final_sale": false
+    },
+    "ORD009": {
+      "id": "ORD009",
+      "customer_id": "C008",
+      "amount": 45.00,
+      "item": "Screen Protector",
+      "status": "delivered",
+      "days_since_delivery": 25,
+      "opened": true,
+      "final_sale": false
+    },
+    "ORD010": {
+      "id": "ORD010",
+      "customer_id": "C009",
+      "amount": 750.00,
+      "item": "Gaming Console",
+      "status": "delivered",
+      "days_since_delivery": 2,
+      "opened": false,
+      "final_sale": false
+    },
+    "ORD011": {
+      "id": "ORD011",
+      "customer_id": "C010",
+      "amount": 120.00,
+      "item": "Digital Music Album (Digital)",
+      "status": "delivered",
+      "days_since_delivery": 5,
+      "opened": true,
+      "final_sale": false,
+      "is_digital": true
+    },
+    "ORD012": {
+      "id": "ORD012",
+      "customer_id": "C011",
+      "amount": 200.00,
+      "item": "Camera Lens",
+      "status": "delivered",
+      "days_since_delivery": 18,
+      "opened": false,
+      "final_sale": false
+    },
+    "ORD013": {
+      "id": "ORD013",
+      "customer_id": "C012",
+      "amount": 350.00,
+      "item": "Ergonomic Chair",
+      "status": "delivered",
+      "days_since_delivery": 20,
+      "opened": true,
+      "final_sale": false
+    },
+    "ORD014": {
+      "id": "ORD014",
+      "customer_id": "C013",
+      "amount": 2500.00,
+      "item": "High-End Camera",
+      "status": "delivered",
+      "days_since_delivery": 6,
+      "opened": false,
+      "final_sale": false
+    },
+    "ORD015": {
+      "id": "ORD015",
+      "customer_id": "C014",
+      "amount": 75.00,
+      "item": "Phone Charger",
+      "status": "delivered",
+      "days_since_delivery": 32,
+      "opened": false,
+      "final_sale": false
+    }
+  }
+}
